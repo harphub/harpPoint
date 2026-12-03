@@ -188,7 +188,7 @@ sweep_thresh_meta <- function(df) {
     num_cases_observed   = purrr::map_int(
       .data[["metadata"]], "num_cases_observed"
     ),
-    num_cases_forecasted = purrr::map_int(
+    num_cases_forecast = purrr::map_int(
       .data[["metadata"]], "num_cases_forecast"
     )
   )
