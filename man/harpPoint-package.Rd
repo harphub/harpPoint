@@ -21,6 +21,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Andrew Singleton \email{andrewts@met.no}
   \item Alex Deckmyn \email{alex.deckmyn@meteo.be}
 }
 

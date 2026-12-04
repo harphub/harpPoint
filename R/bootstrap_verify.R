@@ -130,11 +130,6 @@ bootstrap_verify <- function(
 
   }
 
-  # Add coefficient columns for CRPS
-  if (grepl("ens_verify|ens_crps", suppressWarnings(methods(verif_func)[1]))) {
-    .fcst <- bind_crps_vars(.fcst, !!rlang::ensym(obs_col))
-  }
-
   # Initialize progress bar
   if (show_progress) {
     pb <- progress::progress_bar$new(

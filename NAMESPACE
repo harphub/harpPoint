@@ -93,6 +93,8 @@ importFrom(Rcpp,sourceCpp)
 importFrom(dplyr,vars)
 importFrom(lifecycle,deprecated)
 importFrom(magrittr,"%>%")
-importFrom(rlang,":=")
-importFrom(rlang,.data)
+importFrom(rlang,
+  ":=",
+  .data
+)
 useDynLib(harpPoint)

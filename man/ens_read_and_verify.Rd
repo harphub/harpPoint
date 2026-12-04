@@ -82,10 +82,10 @@ the same members for all forecast models, this should be a numeric vector.
 For specific members from specific models a named list with each element
 having the name of the forecast model and containing a a numeric vector.
 e.g. \cr \code{members = list(eps_model1 = seq(0, 3), eps_model2 = c(2,
-  3))}. \cr For multi model ensembles, each element of this named list should
+3))}. \cr For multi model ensembles, each element of this named list should
 contain another named list with sub model name followed by the desired
 members, e.g. \cr \code{members = list(eps_model1 = list(sub_model1 =
-  seq(0, 3), sub_model2 = c(2, 3)))}}
+seq(0, 3), sub_model2 = c(2, 3)))}}
 
 \item{vertical_coordinate}{The vertical co-ordinate.}
 
