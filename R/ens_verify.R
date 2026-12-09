@@ -619,7 +619,13 @@ ens_verify.harp_ens_point_df <- function(
           isTRUE(summary[2]), isTRUE(hexbin[2]), isTRUE(rank_hist[2]),
           isTRUE(crps[2]), isTRUE(crps_decomp[2]),
           isTRUE(new_ens_score_opts[["map_groups"]]),
-          any(isTRUE(unlist(lapply(new_ens_score_opts, function(x) x[["map_groups"]]))))
+          any(unlist(lapply(new_ens_score_opts, function(x) {
+            if (is.list(x) && "map_groups" %in% names(x)) {
+              isTRUE(x[["map_groups"]])
+            } else {
+              FALSE
+            }
+          })))
         )
       )
       score_map_groupings <- get_score_map_groupings(do_score, map_groupings)
